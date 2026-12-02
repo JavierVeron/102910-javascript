@@ -102,7 +102,7 @@ const resultado2 = productos.filter(item => item.marca == texto);
 console.log("Con el método Filter");
 console.log(resultado2);
 
-
+// Sneak Peak de DOM
 const contenido = document.getElementById("contenido");
 console.log(contenido);
 contenido.innerHTML = "Clase de JavaScript";
